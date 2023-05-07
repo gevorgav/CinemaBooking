@@ -3,15 +3,15 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
     "compile:server": "webpack --config webpack.server.config.js --progress --colors",
     "serve:ssr": "node dist/server",
-    "build:ssr": "npm run build:client-and-server-bundles && npm run compile:server",
-    "build:client-and-server-bundles": "ng build --prod && ng run cinema-booking:server:production --bundleDependencies all"
+    "build:ssr": "node init && npm run build:client-and-server-bundles && npm run compile:server",
+    "build:client-and-server-bundles": "node init && ng build --prod && ng run cinema-booking:server:production --bundleDependencies all"
   },
   "private": true,
   "dependencies": {
